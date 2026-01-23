@@ -6,3 +6,18 @@ theme = 'hugo-bearblog'
 [params]
     author = "NigeriaFeed Editor"
     description = "Nigeria News, Nigerian Newspapers"
+
+[[menu.main]]
+    name = "Dernières News"
+    url = "/"
+    weight = 1
+
+[[menu.main]]
+    name = "Analyses"
+    url = "/posts/"
+    weight = 2
+
+[[menu.main]]
+    name = "À propos"
+    url = "/about/"
+    weight = 3
