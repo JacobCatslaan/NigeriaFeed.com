@@ -1,86 +1,112 @@
-/* Design NigeriaFeed - Newsroom Style */
+/* NIGERIAFEED - PREMIUM NEWSROOM CSS */
+
 :root {
-    --primary: #003366; /* Bleu Marine institutionnel */
-    --accent: #d4a017;  /* Or discret pour le sérieux */
-    --text: #222;
-    --bg: #fdfdfd;
+    --paper: #f9f7f2;      /* Fond crème type papier journal de luxe */
+    --ink: #1a1a1a;        /* Noir d'encre */
+    --accent: #990000;     /* Rouge profond pour le sérieux */
+    --border: #e1e1e1;
 }
 
 body {
-    max-width: 850px;
-    margin: 0 auto;
-    padding: 20px;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background-color: var(--bg);
-    color: var(--text);
-    line-height: 1.7;
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: 'Georgia', serif; /* Police classique et sérieuse */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
 }
 
-/* Header & Titre */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* HEADER STYLE LUXE */
 header {
+    padding: 60px 0 20px 0;
     text-align: center;
-    padding: 40px 0;
-    border-bottom: 4px solid var(--primary);
-    margin-bottom: 40px;
+    border-bottom: 1px solid var(--ink); /* Ligne fine noire */
+    margin-bottom: 50px;
 }
 
 header h1 a {
-    font-size: 3rem;
-    font-weight: 800;
-    color: var(--primary);
+    font-family: "Times New Roman", Times, serif;
+    font-size: 4rem;
+    font-weight: 400;
+    color: var(--ink);
     text-decoration: none;
-    letter-spacing: -2px;
     text-transform: uppercase;
+    letter-spacing: 4px;
 }
 
-/* Navigation */
+/* NAVIGATION MINIMALISTE */
 nav {
-    margin-top: 20px;
+    margin-top: 30px;
     display: flex;
     justify-content: center;
-    gap: 25px;
+    gap: 40px;
+    border-top: 1px solid var(--border);
+    padding-top: 15px;
 }
 
 nav a {
     text-decoration: none;
-    color: #555;
-    font-weight: 600;
-    font-size: 0.9rem;
+    color: var(--ink);
+    font-family: 'Helvetica', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
     text-transform: uppercase;
-    transition: color 0.3s;
+    letter-spacing: 2px;
 }
 
-nav a:hover {
-    color: var(--primary);
-}
-
-/* Liste d'articles */
+/* LISTE D'ARTICLES TYPE "INDEX" */
 ul {
+    list-style: none;
     padding: 0;
 }
 
 li {
-    list-style: none;
-    margin-bottom: 30px;
-    padding-bottom: 20px;
-    border-bottom: 1px solid #eee;
+    display: grid;
+    grid-template-columns: 150px 1fr; /* Date à gauche, titre à droite */
+    align-items: baseline;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--border);
 }
 
 li a {
-    font-size: 1.5rem;
+    font-size: 1.8rem;
     font-weight: 700;
-    color: var(--text);
+    color: var(--ink);
     text-decoration: none;
+    line-height: 1.2;
 }
 
 li a:hover {
-    color: var(--primary);
+    color: var(--accent);
 }
 
 time {
-    display: block;
+    font-family: 'Helvetica', sans-serif;
     font-size: 0.8rem;
-    color: #888;
-    margin-bottom: 5px;
+    color: var(--accent);
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 100px;
+    padding: 40px 0;
+    font-size: 0.7rem;
     text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+    text-align: center;
+    border-top: 1px solid var(--border);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    header h1 a { font-size: 2.2rem; }
+    li { grid-template-columns: 1fr; gap: 10px; }
 }
