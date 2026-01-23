@@ -1,0 +1,8 @@
+baseURL = 'https://nigeriafeed.com/'
+languageCode = 'en-us'
+title = 'NigeriaFeed'
+theme = 'hugo-bearblog'
+
+[params]
+    author = "NigeriaFeed Editor"
+    description = "Nigeria News, Nigerian Newspapers"
