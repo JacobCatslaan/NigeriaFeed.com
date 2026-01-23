@@ -6,7 +6,8 @@ theme = 'hugo-bearblog'
 [params]
     author = "NigeriaFeed Editor"
     description = "Nigeria News, Nigerian Newspapers"
-
+    style = "css/style.css"
+    
 [[menu.main]]
     name = "Dernières News"
     url = "/"
