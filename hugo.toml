@@ -1,13 +1,13 @@
-baseURL = 'https://nigeriafeed.com/'
-languageCode = 'en-us'
-title = 'NigeriaFeed'
-theme = 'hugo-bearblog'
+baseURL = "https://nigeriafeed.com/"
+languageCode = "en-us"
+title = "NigeriaFeed"
+theme = "hugo-bearblog"
 
 [params]
     author = "NigeriaFeed Editor"
     description = "Nigeria News, Nigerian Newspapers"
     style = "css/style.css"
-    
+
 [[menu.main]]
     name = "Dernières News"
     url = "/"
