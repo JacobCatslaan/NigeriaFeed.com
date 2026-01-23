@@ -1,7 +1,7 @@
 baseURL = "https://nigeriafeed.com/"
 languageCode = "en-us"
 title = "NigeriaFeed"
-theme = "hugo-bearblog"
+theme = "newsroom"
 
 [params]
     author = "NigeriaFeed Editor"
