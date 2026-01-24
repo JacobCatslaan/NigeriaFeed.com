@@ -1,14 +1,26 @@
-/* Supprime le liseré et l'espace sous les photos */
-article img, .post-content img, .featured-image {
-    border: none !important;
-    padding: 0 !important;
+/* Suppression radicale de l'espace et du liseré sous les images */
+.post-header img, 
+.post-content img, 
+figure, 
+.featured-image {
     margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+    border: none !important;
     box-shadow: none !important;
     display: block !important;
+    background-color: transparent !important;
 }
 
-/* Si le liseré vient d'une légende (caption) */
-.wp-caption, .img-caption {
-    border: none !important;
-    background: transparent !important;
+/* Newsroom ajoute souvent une marge sur le conteneur de l'article */
+article .post-image-container, 
+article .featured-image-wrapper {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+    line-height: 0 !important; /* Tue l'espace vide sous l'image */
+}
+
+/* Si il y a un texte de légende qui crée du blanc, on le colle */
+figcaption {
+    margin-top: 0 !important;
+    padding-top: 5px !important;
 }
