@@ -7,36 +7,39 @@
     box-sizing: border-box !important;
 }
 
-/* 2. PROTECTION ET TAILLE DU LOGO */
-/* On augmente la max-width et on ajoute du padding pour l'espace */
-img[src*="logo"], .navbar-brand img, .logo img, img[src*="JPG"] {
-    position: static !important;
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-    left: 0 !important;
+/* 2. FORCE L'AGRANDISSEMENT DU LOGO ET DE SON CONTENEUR */
+/* On cible le lien ET l'image pour être sûr que rien ne bloque */
+.navbar-brand, .logo, .nav-logo {
     width: auto !important;
-    
-    /* MODIFICATIONS ICI : Plus grand et plus d'espace */
-    max-width: 280px !important; /* Taille augmentée */
-    padding-top: 15px !important; /* Espace en haut */
-    padding-bottom: 15px !important; /* Espace en bas */
-    
-    display: inline-block !important;
-    visibility: visible !important;
-    opacity: 1 !important;
+    max-width: none !important;
+    display: flex !important;
+    align-items: center !important;
 }
 
-/* On s'assure que le container du menu ne bouge pas */
+img[src*="logo"], .navbar-brand img, .logo img, img[src*="JPG"] {
+    position: static !important;
+    margin: 0 !important;
+    
+    /* ICI ON FORCE LA TAILLE - Augmente ces chiffres si besoin */
+    width: 320px !important; 
+    max-width: 320px !important; 
+    
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    height: auto !important;
+}
+
+/* On force la barre du haut à s'adapter à la nouvelle taille */
 header, .navbar, .nav-container {
     position: relative !important;
-    left: 0 !important;
-    margin-left: 0 !important;
     width: 100% !important;
     z-index: 9999 !important;
     background: #ffffff !important;
-    min-height: 90px !important; /* Donne de la hauteur à la barre du haut */
-    display: flex !important;
-    align-items: center !important;
+    height: auto !important; /* Laisse la barre grandir avec le logo */
+    min-height: 100px !important; 
 }
 
 /* 3. L'IMAGE DE L'ARTICLE EN PLEINE LARGEUR */
@@ -49,4 +52,35 @@ article figure img:not([src*="logo"]) {
     left: 50% !important;
     right: 50% !important;
     margin-left: -50vw !important;
-    margin
+    margin-right: -50vw !important;
+    height: auto !important;
+    max-height: 500px !important;
+    object-fit: cover !important;
+    display: block !important;
+}
+
+/* 4. NETTOYAGE DES GRILLES */
+.grid-reverse, .grid-reverse > div, .grid-reverse > figure {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+}
+
+/* 5. TEXTE */
+.post_body, .post_content, .post_title, .post_inner_content {
+    line-height: 1.6 !important;
+    max-width: 800px !important;
+    margin: 0 auto !important;
+    padding: 20px !important;
+    display: block !important;
+}
+
+/* 6. SUPPRESSION DU "DESIGNED BY" */
+.footer-copyright span:last-child, 
+.footer-designed-by, 
+.designed-by,
+footer a[href*="github.com"],
+.footer_copyright_designed {
+    display: none !important;
+}
