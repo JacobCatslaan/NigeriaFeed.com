@@ -1,6 +1,5 @@
-/* 1. COMPRESSION DU TEXTE (Pour éviter le débordement que tu as vu) */
+/* 1. COMPRESSION DU TEXTE ET POLICE */
 :root {
-    /* On force une police qui ne "pousse" pas les murs */
     --font: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif !important;
 }
 
@@ -10,7 +9,27 @@
     overflow-wrap: break-word !important;
 }
 
-/* 2. ON CASSE LA GRILLE DU THÈME (Ton code) */
+/* 2. PROTECTION DU LOGO ET DE LA NAVIGATION (IMPORTANT) */
+/* On isole le header pour qu'il ne subisse pas les décalages de l'image */
+header, .navbar, .nav, .logo, .navbar-brand {
+    position: relative !important;
+    left: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    width: 100% !important;
+    z-index: 9999 !important;
+    display: flex !important;
+    background: #ffffff !important; /* Force le fond blanc derrière le logo */
+}
+
+.logo img, .navbar-brand img {
+    position: static !important;
+    max-width: 200px !important;
+    height: auto !important;
+    margin: 10px !important;
+}
+
+/* 3. ON CASSE LA GRILLE DU THÈME POUR L'ARTICLE */
 .grid-reverse, 
 .grid-reverse > div, 
 .grid-reverse > figure {
@@ -21,10 +40,12 @@
     padding: 0 !important;
 }
 
-/* 3. L'IMAGE EN PLEINE LARGEUR (Ton code amélioré) */
+/* 4. L'IMAGE EN PLEINE LARGEUR (Effet Cinéma) */
+/* On applique cet effet seulement aux images de l'article, pas au logo */
 .post-header img, 
 .featured-image img,
-.post_thumbnail {
+.post_thumbnail,
+article img.cover {
     width: 100vw !important;
     position: relative !important;
     left: 50% !important;
@@ -32,25 +53,14 @@
     margin-left: -50vw !important;
     margin-right: -50vw !important;
     height: auto !important;
+    max-height: 500px !important; /* Optionnel: pour éviter que l'image soit trop haute */
+    object-fit: cover !important;
     display: block !important;
     border: none !important;
-    padding: 0 !important;
 }
 
-/* 4. SUPPRESSION DU LISERÉ ET DU FOND BLANC */
+/* 5. SUPPRESSION DES BORDURES ET FONDS INUTILES */
 .post-header, .featured-image, figure, .post_inner {
     background: transparent !important;
     line-height: 0 !important; 
-    padding: 0 !important;
-    border: none !important;
-}
-
-/* 5. ON REMET DU PADDING UNIQUEMENT POUR LE TEXTE */
-.post_body, .post_content, .post_title, .post_date {
-    line-height: 1.6 !important; /* On redonne de l'air au texte uniquement */
-    max-width: 800px !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
-    padding-left: 20px !important;
-    padding-right: 20px !important;
-}
+    padding: 0 !
