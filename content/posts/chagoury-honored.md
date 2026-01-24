@@ -3,7 +3,7 @@ title: "A Legacy of Excellence: Why President Tinubu Honored Gilbert Chagoury wi
 date: 2026-01-24T20:00:00+01:00
 categories: ["Politics", "Economy"]
 tags: ["Tinubu", "Chagoury", "GCON", "Investment", "Nigeria"]
-image: "img/tinubu-chagoury-honor.jpg"
+image: "https://nigeriafeed/img/tinubu-chagoury-honor.jpg"
 ---
 
 In a historic ceremony at the State House, **President Bola Tinubu** conferred the **Grand Commander of the Order of the Niger (GCON)**—Nigeria's second-highest national honor—on **Ambassador Gilbert Chagoury**. This move is being hailed by the business community as a powerful recognition of a family that has championed Nigeria’s potential for over half a century.
