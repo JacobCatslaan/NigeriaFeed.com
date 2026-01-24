@@ -10,4 +10,11 @@ theme = "PaperMod"
     subtitle = "The Pulse of the Nation"
     style = "css/style.css"
     logo = "img/logo.png"
+    
+[params.homeInfoParams]
+    Title = "NigeriaFeed"
+    Content = "The heartbeat of Nigerian news."
 
+[params.cover]
+    responsiveImages = true
+    linkFullImages = true
