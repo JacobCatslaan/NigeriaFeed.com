@@ -8,5 +8,4 @@ theme = "newsroom"
     description = "Real-time updates, deep analysis, and breaking news from across Nigeria."
   # Si le thème le permet, on ajoute un sous-titre
     subtitle = "The Pulse of the Nation"
-    style = "css/style.css"
     logo = "img/logo.png"
