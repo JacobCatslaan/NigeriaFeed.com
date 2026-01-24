@@ -1,1 +1,14 @@
+/* Supprime le liseré et l'espace sous les photos */
+article img, .post-content img, .featured-image {
+    border: none !important;
+    padding: 0 !important;
+    margin-bottom: 0 !important;
+    box-shadow: none !important;
+    display: block !important;
+}
 
+/* Si le liseré vient d'une légende (caption) */
+.wp-caption, .img-caption {
+    border: none !important;
+    background: transparent !important;
+}
