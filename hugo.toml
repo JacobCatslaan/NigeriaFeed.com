@@ -11,17 +11,3 @@ theme = "newsroom"
     style = "css/style.css"
     logo = "img/logo.png"
 
-[[menu.main]]
-    name = "Dernières News"
-    url = "/"
-    weight = 1
-
-[[menu.main]]
-    name = "Analyses"
-    url = "/posts/"
-    weight = 2
-
-[[menu.main]]
-    name = "À propos"
-    url = "/about/"
-    weight = 3
