@@ -3,9 +3,8 @@ title: "Eyes in the Sky: How Tinubu’s New Drone Fleet is Dismantling Bandit Ca
 date: 2026-01-24T16:00:00+01:00
 categories: ["Security", "Technology"]
 tags: ["Tinubu", "Drones", "Nigeria Army", "Northwest"]
-featured_image: "img/tinubu-drones.png"
+featured_image: "https://nigeriafeed.com/img/tinubu-drones.png"
 ---
-
 **ABUJA, Nigeria** – The once-feared forests of Nigeria's Northwest, long a haven for banditry and kidnapping, are now witnessing a new era of security. Under President **Bola Tinubu’s** decisive leadership, the Nigerian Armed Forces have unveiled a sophisticated drone fleet, transforming the fight against insecurity into a high-tech aerial offensive.
 
 ### Precision Strikes, Reduced Risk
