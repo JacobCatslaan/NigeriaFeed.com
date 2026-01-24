@@ -1,21 +1,33 @@
-/* Pour que l'image de l'article soit comme sur l'exemple (sans padding) */
+/* 1. ON CASSE LA GRILLE DU THÈME */
+.grid-reverse, 
+.grid-reverse > div, 
+.grid-reverse > figure {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* 2. ON FORCE L'IMAGE EN PLEINE LARGEUR (FULL BLEED) */
+/* Cette technique '100vw' permet à l'image de toucher les bords de l'écran 
+   même si le parent a des marges */
 .post-header img, 
-.featured-image img,
-.post-content img {
-    width: 100vw !important; /* Prend toute la largeur de l'écran */
+.featured-image img {
+    width: 100vw !important;
     position: relative !important;
     left: 50% !important;
     right: 50% !important;
     margin-left: -50vw !important;
     margin-right: -50vw !important;
-    margin-top: 0 !important;
-    margin-bottom: 2rem !important;
-    max-width: none !important;
+    height: auto !important;
+    display: block !important;
+    border: none !important;
+    padding: 0 !important;
 }
 
-/* Supprime le fond blanc et les marges du conteneur de l'image */
-.post-header, .featured-image {
-    padding: 0 !important;
-    margin: 0 !important;
+/* 3. NETTOYAGE DU FOND BLANC */
+.post-header, .featured-image, figure {
     background: transparent !important;
+    line-height: 0 !important; /* Supprime l'espace blanc de 1px sous l'image */
 }
