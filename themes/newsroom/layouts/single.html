@@ -2,28 +2,35 @@
   <div class="wrap mt post">
     <div>
       {{- $date := (dateFormat "02. January 2006" .Date) -}}
-      <p class=post_date>{{ $date }}</p>
+      <p class="post_date">{{ $date }}</p>
       <h1 class="post_title">{{ .Title }}</h1>
-      <div class="post_body">
-        <div class="post_inner">
-        {{ $image := partial "func/getImage" . }}
-        {{ with .Params.image }}
-          <img src="{{ $image }}" alt="{{ . }}" class="post_thumbnail">
-        {{ end }}
-          {{ .Content }}
+      
+      {{ $image := partial "func/getImage" . }}
+      {{ with .Params.image }}
+        <div style="margin: 0; padding: 0; line-height: 0;">
+          <img src="{{ $image }}" alt="{{ . }}" style="width: 100%; height: auto; display: block; border: none; margin: 0 0 20px 0;">
         </div>
+      {{ end }}
+
+      <div class="post_body">
+        <div class="post_inner" style="padding-top: 0;"> {{ .Content }}
+        </div>
+        
         <div class="post_extra mb-2">
           {{ partialCached "share" . }}
         </div>
         <div>
-        {{ template "_internal/disqus.html" . }}
+          {{ template "_internal/disqus.html" . }}
         </div>
       </div>
     </div>
-    <a href={{ absURL "" }} class="post_nav"><span class="post_next">{{ T "latest_posts" }}
-      <svg class="icon icon_scale">
-        <use xlink:href="#double-arrow"></use>
-      </svg>
-    </span></a>
+    
+    <a href={{ absURL "" }} class="post_nav">
+      <span class="post_next">{{ T "latest_posts" }}
+        <svg class="icon icon_scale">
+          <use xlink:href="#double-arrow"></use>
+        </svg>
+      </span>
+    </a>
   </div>
 {{ end }}
