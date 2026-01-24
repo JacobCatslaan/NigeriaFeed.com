@@ -1,7 +1,7 @@
 ---
 title: "Green Growth: How Tinubu’s CNG Initiative is Slashing Transport Costs for Nigerians"
 date: 2026-01-24
-image: "https://images.unsplash.com/photo-1617953141905-b27fb1f17d88?q=80&w=2000"
+image: "https://nigeriafeed.com/img/tinubu-cng.jpg"
 description: "How the Presidential CNG Initiative is providing a strategic antidote to fuel subsidy removal."
 draft: false
 ---
