@@ -1,11 +1,12 @@
 ---
 title: "Energy: Tinubu Unlocks Historic $20 Billion Investment with Shell"
-date: 2026-01-24
-cover:
-    image: "img/tinubu-shell.png" # PaperMod utilise 'cover' au lieu de 'image'
-    alt: "President Tinubu and Shell CEO"
-    relative: false
+date: 2026-01-24T10:00:00+01:00
+featured: true
+image: "https://nigeriafeed.com/img/tinubu-shell.png"
+categories: ["Economy", "Energy"]
 ---
+
+President Bola Ahmed Tinubu has reached a landmark agreement with Shell Petroleum Development Company, unlocking a historic $20 billion investment in Nigeria's energy sector...
 
 In a strategic move to transform the nation’s energy landscape, President Bola Tinubu officially approved targeted fiscal and regulatory incentives for the Bonga South West offshore oil project on January 23, 2026. This decision marks a major victory for Nigeria’s economic attractiveness.
 
