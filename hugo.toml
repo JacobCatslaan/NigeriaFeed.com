@@ -9,6 +9,7 @@ theme = "newsroom"
   # Si le thème le permet, on ajoute un sous-titre
     subtitle = "The Pulse of the Nation"
     style = "css/style.css"
+    logo = "img/logo.png"
 
 [[menu.main]]
     name = "Dernières News"
