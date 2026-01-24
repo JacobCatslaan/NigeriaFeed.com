@@ -2,7 +2,7 @@
 title: "Energy: Tinubu Unlocks Historic $20 Billion Investment with Shell"
 date: 2026-01-24T10:00:00+01:00
 featured: true
-image: "img/tinubu-shell.jpg"
+image: "img/tinubu-shell.png"
 categories: ["Economy", "Energy"]
 ---
 
