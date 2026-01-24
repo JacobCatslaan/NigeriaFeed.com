@@ -1,14 +1,21 @@
-/* SUPPRESSION DU CADRE BLANC AUTOUR DE LA PHOTO */
-.post-header, .featured-image, figure {
-    background: none !important;
-    border: none !important;
-    padding: 0 !important;
-    margin: 0 !important;
-    box-shadow: none !important;
+/* Pour que l'image de l'article soit comme sur l'exemple (sans padding) */
+.post-header img, 
+.featured-image img,
+.post-content img {
+    width: 100vw !important; /* Prend toute la largeur de l'écran */
+    position: relative !important;
+    left: 50% !important;
+    right: 50% !important;
+    margin-left: -50vw !important;
+    margin-right: -50vw !important;
+    margin-top: 0 !important;
+    margin-bottom: 2rem !important;
+    max-width: none !important;
 }
 
-.post-header img, .featured-image img {
-    width: 100% !important;
-    display: block !important;
-    border-radius: 0 !important; /* Enlève les coins arrondis si présents */
+/* Supprime le fond blanc et les marges du conteneur de l'image */
+.post-header, .featured-image {
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
 }
