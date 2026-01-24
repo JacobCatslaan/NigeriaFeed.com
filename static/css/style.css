@@ -1,139 +1,76 @@
-/* NIGERIAFEED - PREMIUM NEWSROOM CSS */
+/* NIGERIAFEED - PREMIUM DYNAMIC NEWSROOM */
 
 :root {
-    --paper: #f9f7f2;      /* Fond crème type papier journal de luxe */
+    --paper: #f9f7f2;      /* Fond crème luxe */
     --ink: #1a1a1a;        /* Noir d'encre */
-    --accent: #990000;     /* Rouge profond pour le sérieux */
+    --accent: #008751;     /* Vert Nigeria */
     --border: #e1e1e1;
 }
 
 body {
     background-color: var(--paper);
     color: var(--ink);
-    font-family: 'Georgia', serif; /* Police classique et sérieuse */
+    font-family: 'Georgia', serif;
     margin: 0;
     padding: 0;
     line-height: 1.6;
 }
 
 .container {
-    max-width: 1000px;
+    max-width: 1100px; /* Un peu plus large pour la grille */
     margin: 0 auto;
-    padding: 0 40px;
+    padding: 0 20px;
 }
 
-/* HEADER STYLE LUXE */
+/* --- HEADER & LOGO --- */
 header {
-    padding: 60px 0 20px 0;
+    padding: 40px 0;
     text-align: center;
-    border-bottom: 1px solid var(--ink); /* Ligne fine noire */
-    margin-bottom: 50px;
+    background: var(--paper);
+    border-bottom: 3px double var(--ink); /* Double ligne style journal */
+    margin-bottom: 40px;
 }
 
-header h1 a {
-    font-family: "Times New Roman", Times, serif;
-    font-size: 4rem;
-    font-weight: 400;
+/* Style spécifique pour ton logo NF */
+.navbar-brand, header h1 a {
+    font-family: 'Playfair Display', 'Times New Roman', serif;
+    font-size: 3.5rem;
+    font-weight: 900;
     color: var(--ink);
     text-decoration: none;
     text-transform: uppercase;
-    letter-spacing: 4px;
+    letter-spacing: -2px;
+    display: block;
 }
 
-/* NAVIGATION MINIMALISTE */
-nav {
-    margin-top: 30px;
-    display: flex;
-    justify-content: center;
+.navbar-brand span, header h1 a::first-letter {
+    color: var(--accent);
+    font-size: 1.2em;
+}
+
+/* Cache le menu si présent dans le HTML (comme tu ne veux pas de menu) */
+nav { display: none; }
+
+/* --- GRILLE D'ACTUALITÉS (LE FIL) --- */
+/* Transforme la liste Hugo en grille dynamique */
+ul, .posts-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 articles côte à côte */
     gap: 40px;
-    border-top: 1px solid var(--border);
-    padding-top: 15px;
-}
-
-nav a {
-    text-decoration: none;
-    color: var(--ink);
-    font-family: 'Helvetica', sans-serif;
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-}
-
-/* LISTE D'ARTICLES TYPE "INDEX" */
-ul {
     list-style: none;
     padding: 0;
 }
 
-li {
-    display: grid;
-    grid-template-columns: 150px 1fr; /* Date à gauche, titre à droite */
-    align-items: baseline;
-    padding: 25px 0;
-    border-bottom: 1px solid var(--border);
+/* LE PREMIER ARTICLE (LA UNE) */
+/* Il prend toute la largeur et l'image est immense */
+li:first-child, article:first-of-type {
+    grid-column: 1 / -1; 
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 40px;
+    margin-bottom: 20px;
 }
 
-li a {
-    font-size: 1.8rem;
-    font-weight: 700;
-    color: var(--ink);
-    text-decoration: none;
-    line-height: 1.2;
-}
-
-li a:hover {
-    color: var(--accent);
-}
-
-time {
-    font-family: 'Helvetica', sans-serif;
-    font-size: 0.8rem;
-    color: var(--accent);
-    font-weight: bold;
-}
-
-/* FOOTER */
-footer {
-    margin-top: 100px;
-    padding: 40px 0;
-    font-size: 0.7rem;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    color: #888;
-    text-align: center;
-    border-top: 1px solid var(--border);
-}
-
-/* RESPONSIVE */
-@media (max-width: 600px) {
-    header h1 a { font-size: 2.2rem; }
-    li { grid-template-columns: 1fr; gap: 10px; }
-}
-/* Style personnalisé pour le titre NigeriaFeed */
-.navbar-brand {
-    font-family: 'Playfair Display', serif; /* Une police de journal élégante */
-    font-weight: 900;
-    text-transform: uppercase;
-    letter-spacing: -1px;
-    color: #1a1a1a;
-}
-
-.navbar-brand::first-letter {
-    color: #008751; /* Le vert du drapeau du Nigeria */
-    font-size: 1.2em;
-}
-/* Pour que l'image ne dépasse jamais et soit bien cadrée */
-article img {
-    width: 100%;
-    height: 400px; /* Force une hauteur élégante pour le grand article */
-    object-fit: cover; /* Recadre l'image au centre sans la déformer */
-    object-position: center; 
-    border-radius: 8px;
-    display: block;
-}
-
-/* On ajuste la taille pour les petits articles plus bas */
-.posts-list article:not(:first-child) img {
-    height: 250px; 
-}
+/* --- IMAGES --- */
+/* C'est ici qu'on règle ton problème de cadrage */
+li img, article img {
+    width: 100% !important;
