@@ -1,4 +1,16 @@
-/* 1. ON CASSE LA GRILLE DU THÈME */
+/* 1. COMPRESSION DU TEXTE (Pour éviter le débordement que tu as vu) */
+:root {
+    /* On force une police qui ne "pousse" pas les murs */
+    --font: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif !important;
+}
+
+* {
+    box-sizing: border-box !important;
+    word-wrap: break-word !important;
+    overflow-wrap: break-word !important;
+}
+
+/* 2. ON CASSE LA GRILLE DU THÈME (Ton code) */
 .grid-reverse, 
 .grid-reverse > div, 
 .grid-reverse > figure {
@@ -9,11 +21,10 @@
     padding: 0 !important;
 }
 
-/* 2. ON FORCE L'IMAGE EN PLEINE LARGEUR (FULL BLEED) */
-/* Cette technique '100vw' permet à l'image de toucher les bords de l'écran 
-   même si le parent a des marges */
+/* 3. L'IMAGE EN PLEINE LARGEUR (Ton code amélioré) */
 .post-header img, 
-.featured-image img {
+.featured-image img,
+.post_thumbnail {
     width: 100vw !important;
     position: relative !important;
     left: 50% !important;
@@ -26,8 +37,20 @@
     padding: 0 !important;
 }
 
-/* 3. NETTOYAGE DU FOND BLANC */
-.post-header, .featured-image, figure {
+/* 4. SUPPRESSION DU LISERÉ ET DU FOND BLANC */
+.post-header, .featured-image, figure, .post_inner {
     background: transparent !important;
-    line-height: 0 !important; /* Supprime l'espace blanc de 1px sous l'image */
+    line-height: 0 !important; 
+    padding: 0 !important;
+    border: none !important;
+}
+
+/* 5. ON REMET DU PADDING UNIQUEMENT POUR LE TEXTE */
+.post_body, .post_content, .post_title, .post_date {
+    line-height: 1.6 !important; /* On redonne de l'air au texte uniquement */
+    max-width: 800px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
 }
