@@ -4,7 +4,7 @@ date: 2026-01-25T14:00:00+01:00
 author: "News Desk"
 categories: ["Politics", "National Security", "Humanitarian"]
 tags: ["Tinubu", "Nigeria 2026", "Guards Brigade", "Resettlement", "NELFUND"]
-image: "https://nigeriafeed.com/img/tinubu-progress-2026.jpg"
+image: "https://nigeriafeed.com/img/tinubu-progress.png"
 ---
 
 **ABUJA** — As January 2026 unfolds, President **Bola Ahmed Tinubu’s** "Renewed Hope" agenda is hitting a significant stride, marking a weekend of dual victories in both national security and humanitarian restoration. From the secured streets of the capital to the rebuilding of communities in the Northeast, the administration is demonstrating a coordinated approach to governance that prioritizes both strength and empathy.
