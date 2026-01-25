@@ -1,6 +1,6 @@
 ---
 title: "Nigeria’s 2026 Resilience: President Tinubu Balances National Security Success with Social Restoration"
-date: 2026-01-25T14:00:00+01:00
+date: 2026-01-24T12:00:00+01:00
 author: "News Desk"
 categories: ["Politics", "National Security", "Humanitarian"]
 tags: ["Tinubu", "Nigeria 2026", "Guards Brigade", "Resettlement", "NELFUND"]
