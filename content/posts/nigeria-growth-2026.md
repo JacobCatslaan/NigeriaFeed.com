@@ -3,7 +3,7 @@ title: "Nigeria’s Economic Fortress: Foreign Reserves Cross $46B as Tinubu’s
 date: 2026-01-25T15:00:00+01:00
 categories: ["Economy", "Investment"]
 tags: ["Tinubu", "Foreign Reserves", "Chagoury", "GCON", "Naira"]
-image: "img/nigeria-growth-2026.png"
+image: "https://nigeriafeed.com/img/nigeria-growth-2026.png"
 ---
 
 **ABUJA, Nigeria** — In a historic milestone for President **Bola Ahmed Tinubu’s** administration, Nigeria’s foreign exchange reserves have surged past the **$46 billion** mark this January 2026. This peak, the highest in nearly a decade, signals a decisive turning point for Africa’s largest economy and provides a powerful buffer for the national currency.
